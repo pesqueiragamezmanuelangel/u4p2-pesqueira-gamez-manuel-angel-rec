@@ -53,3 +53,12 @@ sus propios servicios (probado con usuario_a y usuario_b).
 ## Prueba de aislamiento
 <!-- reemplaza el texto entre corchetes por la descripción de tu prueba -->
 Se creo un aislamiento de los servicios por medio de el usuario logueado, con esto cada usuario puede eliminar, ediatr o crear sus propios servicios sin poder hacer tales acciones para los servicios de otros usuarios.
+
+## Semana 7 - UI review
+1 - Los botones cuentan con un aria-label describiendo su accion.
+
+2 - El texto con el menor contraste (placeholder) se lee de manera comoda.
+
+3 - Absolutamente todos los campos o botones se pueden enfocar por medio del TAB.
+
+4 - Al reducir el ancho de la pantalla la tabla o formulario se reacomodan.
