@@ -56,6 +56,7 @@ def servicios(request):
     # servicios: la página actual (se recorre igual que una lista) · query: para que el buscador recuerde lo escrito
     return render(request, 'core/servicios.html', {'servicios': pagina, 'query': query})
 
+
 # @login_required: si nadie inició sesión, Django lo manda a LOGIN_URL (el login de /admin)
 @login_required
 # crear_servicio: la vista que atiende /servicios/nuevo/
