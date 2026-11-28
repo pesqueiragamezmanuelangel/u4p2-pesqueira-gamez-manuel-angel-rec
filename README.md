@@ -22,12 +22,12 @@ Se evidencio que la aplicacion esta corriendo de manera local, la base de datos 
 <!-- sección con la URL pública de Render -->
 ## Demo en vivo (producción)
 <!-- tu dirección real de Render -->
-https://u3p2-pesqueira-gamez-manuel-angel-rec.onrender.com/
+https://u4p1-pesqueira-gamez-manuel-angel-rec.onrender.com/
 
 <!-- sección con la URL del panel de administración -->
 ## Panel de administración
 <!-- misma dirección + /admin -->
-https://u3p2-pesqueira-gamez-manuel-angel-rec.onrender.com/admin
+https://u4p1-pesqueira-gamez-manuel-angel-rec.onrender.com/admin/
 
 <!-- resumen de lo que hiciste esta semana -->
 ## Semana 4 — Modelos y despliegue dinámico
@@ -55,6 +55,8 @@ sus propios servicios (probado con usuario_a y usuario_b).
 Se creo un aislamiento de los servicios por medio de el usuario logueado, con esto cada usuario puede eliminar, ediatr o crear sus propios servicios sin poder hacer tales acciones para los servicios de otros usuarios.
 
 ## Semana 7 - UI review
+
+
 1 - Los botones cuentan con un aria-label describiendo su accion.
 
 2 - El texto con el menor contraste (placeholder) se lee de manera comoda.
@@ -65,3 +67,4 @@ Se creo un aislamiento de los servicios por medio de el usuario logueado, con es
 
 Se agregaron paginaciones a la pagina de servicios, asi
 como los botones correspondientes para su correcto funcionamiento. Tambien se agrego un buscador para filtrar por servicio deseado.
+Paginación, búsqueda simple y estado vacío agregados al listado.
