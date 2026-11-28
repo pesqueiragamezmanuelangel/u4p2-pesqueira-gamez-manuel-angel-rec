@@ -1,5 +1,5 @@
 <!-- título del repo: cambia por tus nombres reales -->
-# U3p2 — Pesqueira Gamez Manuel Angel
+# U4p1 — Pesqueira Gamez Manuel Angel
 
 <!-- sección con los pasos para correr el proyecto en otra computadora -->
 ## Cómo correrlo localmente
@@ -62,3 +62,6 @@ Se creo un aislamiento de los servicios por medio de el usuario logueado, con es
 3 - Absolutamente todos los campos o botones se pueden enfocar por medio del TAB.
 
 4 - Al reducir el ancho de la pantalla la tabla o formulario se reacomodan.
+
+Se agregaron paginaciones a la pagina de servicios, asi
+como los botones correspondientes para su correcto funcionamiento. Tambien se agrego un buscador para filtrar por servicio deseado.
